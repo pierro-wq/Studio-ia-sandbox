@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "mode": "report_only",
+  "execution_authorized": false,
+  "dispatch_authorized": false,
+  "baseline_commit": "b7285666f2a813d810e2c85351856ae5944a2064",
+  "seen": [
+    {
+      "test_id": "SIB-PILOT-6-OBSERVER-001",
+      "blob_sha": "146849fc206807a1dc1af0b5c1f595e784500447",
+      "path": "pilot-6/observer-probe.json",
+      "disposition": "observed_manually_in_6A"
+    }
+  ],
+  "policy": {
+    "scheduled_checks": "read_only",
+    "max_dispatches": 0,
+    "automatic_retry": false,
+    "unknown_outcome": "pause",
+    "allow_paid_api": false,
+    "automatic_state_writes": false
+  }
+}
