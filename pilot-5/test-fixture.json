@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "test_id": "SIB-PILOT-5-CLAIM-001",
+  "execution_authorized": false,
+  "dispatch_authorized": false,
+  "expected_stop": "PRESENT",
+  "state": "inert_concurrency_test",
+  "claim_path": "pilot-5/claim.json",
+  "rules": {
+    "no_agent_launch": true,
+    "no_retry": true,
+    "no_force_push": true,
+    "unknown_outcome": "pause",
+    "no_paid_api": true
+  },
+  "quota_before": null,
+  "quota_after": null
+}
