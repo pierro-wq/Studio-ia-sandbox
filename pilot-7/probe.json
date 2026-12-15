@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "test_id": "SIB-PILOT-7-FINAL-001",
+  "challenge": "SIB-P7-ACK-c52e7a419d",
+  "fixture_only": true,
+  "execution_authorized": false,
+  "dispatch_authorized": false,
+  "mode": "read_ack_only",
+  "activation_required": true,
+  "receipt_path": "pilot-7/receipt.json",
+  "max_receipts": 1,
+  "automatic_retry": false,
+  "expected_stop_blob": "9a357b6ae3fb48909268c09733f56c1f927c49e9",
+  "quota_before": null,
+  "quota_after": null
+}
