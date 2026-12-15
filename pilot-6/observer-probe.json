@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "test_id": "SIB-PILOT-6-OBSERVER-001",
+  "kind": "read_only_observer_probe",
+  "execution_authorized": false,
+  "dispatch_authorized": false,
+  "expected_stop": "PRESENT",
+  "expected_stop_blob": "9a357b6ae3fb48909268c09733f56c1f927c49e9",
+  "base_commit": "4187ac2ec1eaae80cb806e0012372a1d218cb1f9",
+  "policy": {
+    "allowed_repository": "pierro-wq/Studio-ia-sandbox",
+    "allowed_branch": "pilot-6-observer",
+    "allowed_path": "pilot-6/observer-probe.json",
+    "mode": "report_only",
+    "max_checks_per_invocation": 1,
+    "max_dispatches": 0,
+    "automatic_retry": false,
+    "allow_agent_launch": false,
+    "paid_api_authorized": false,
+    "unknown_outcome": "pause",
+    "dedup_key": "test_id+blob_sha"
+  },
+  "quotas": {
+    "before": null,
+    "after": null
+  }
+}
