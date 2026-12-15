@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "relay_id": "SANDBOX-3B-DEMO-001",
+  "result": {
+    "status": "completed",
+    "duration_seconds": 12.5
+  },
+  "expected_stop": "PRESENT",
+  "execution_authorized": false
+}
